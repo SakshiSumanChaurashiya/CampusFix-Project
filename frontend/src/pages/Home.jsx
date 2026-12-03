@@ -2,8 +2,7 @@
 import { useEffect, useState } from "react";
 import "./Home.css";
 
-const API_URL = "http://localhost:5000/api/complaints";
-
+const API_URL = `${import.meta.env.VITE_API_URL}/api/complaints`;
 function Home() {
   const [complaints, setComplaints] = useState([]);
   const [activePage, setActivePage] = useState("home");
